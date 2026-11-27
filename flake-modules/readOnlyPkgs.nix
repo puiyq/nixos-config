@@ -4,7 +4,7 @@
     { system, ... }:
     let
       overlays = [
-        inputs.selector4nix.overlays.default
+        inputs.omniflake.flakes.selector4nix.overlays.default
         inputs.chaotic.overlays.cache-friendly
         inputs.wowtype.overlays.default
         inputs.mynur.overlays.default

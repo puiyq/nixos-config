@@ -18,7 +18,7 @@ let
   mkSubstituter = urls: map (url: { inherit url; }) urls;
 in
 {
-  imports = [ inputs.selector4nix.nixosModules.selector4nix ];
+  imports = [ inputs.omniflake.flakes.selector4nix.nixosModules.selector4nix ];
 
   nix = {
     package = pkgs.nixVersions.latest;

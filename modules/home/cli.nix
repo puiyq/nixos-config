@@ -6,7 +6,7 @@
 }:
 
 {
-  imports = [ inputs.nix-index-database.homeModules.nix-index ];
+  imports = [ inputs.omniflake.flakes.nix-index-database.homeModules.nix-index ];
 
   programs = {
     bat = {

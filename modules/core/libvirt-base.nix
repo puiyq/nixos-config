@@ -16,9 +16,9 @@ let
       hostdevs ? [ ],
       shmDevices ? [ ],
     }:
-    inputs.nixvirt.lib.domain.writeXML (
+    inputs.omniflake.flakes.nixvirt.lib.domain.writeXML (
       let
-        base = inputs.nixvirt.lib.domain.templates.windows {
+        base = inputs.omniflake.flakes.nixvirt.lib.domain.templates.windows {
           name = "win11";
           uuid = "faa13f7f-09df-4eea-a773-4fecc4b4bd04";
 
@@ -122,7 +122,7 @@ let
     );
 in
 {
-  imports = [ inputs.nixvirt.nixosModules.default ];
+  imports = [ inputs.omniflake.flakes.nixvirt.nixosModules.default ];
 
   systemd.tmpfiles.rules = [ "h /var/lib/libvirt/images +C - - - -" ];
   environment.sessionVariables.LIBVIRT_DEFAULT_URI = "qemu:///system";

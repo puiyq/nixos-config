@@ -4,7 +4,7 @@
   ...
 }:
 {
-  imports = [ inputs.stylix.nixosModules.stylix ];
+  imports = [ inputs.omniflake.flakes.stylix.nixosModules.stylix ];
 
   stylix = {
     enable = true;

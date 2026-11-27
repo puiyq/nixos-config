@@ -9,7 +9,7 @@
 {
   imports = [
     ./settings.nix
-    inputs.steam-config-nix.nixosModules.default
+    inputs.omniflake.flakes.steam-config-nix.nixosModules.default
   ];
 
   hardware.graphics = {

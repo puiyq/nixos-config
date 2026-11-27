@@ -7,8 +7,8 @@
     networks = [
       {
         active = true;
-        definition = inputs.nixvirt.lib.network.writeXML (
-          inputs.nixvirt.lib.network.templates.bridge {
+        definition = inputs.omniflake.flakes.nixvirt.lib.network.writeXML (
+          inputs.omniflake.flakes.nixvirt.lib.network.templates.bridge {
             uuid = "6bbe6459-51b6-4fa8-849e-eb0179523243";
             subnet_byte = 122;
           }
@@ -18,7 +18,7 @@
     pools = [
       {
         active = true;
-        definition = inputs.nixvirt.lib.pool.writeXML {
+        definition = inputs.omniflake.flakes.nixvirt.lib.pool.writeXML {
           name = "default";
           uuid = "a1b2c3d4-e5f6-7890-abcd-ef1234567890";
           type = "dir";

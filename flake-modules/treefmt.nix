@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  imports = [ inputs.treefmt-nix.flakeModule ];
+  imports = [ inputs.omniflake.flakes.treefmt-nix.flakeModule ];
 
   perSystem.treefmt =
     { lib, pkgs, ... }:

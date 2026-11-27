@@ -48,7 +48,7 @@
     "kernel.kptr_restrict" = 2;
   };
 
-  imports = [ inputs.run0-pkexec-shim.nixosModules.default ];
+  imports = [ inputs.mynur.nixosModules.run0-pkexec-shim ];
 
   security = {
     rtkit.enable = true;
