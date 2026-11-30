@@ -59,7 +59,7 @@
           };
         };
         "489830" = {
-          enable = host == "roselia";
+          enable = false;
           name = "The Elder Scrolls V: Skyrim Special Edition";
           compatTool = pkgs.dwproton-bin;
           wrappers = [ (lib.getExe pkgs.gamemode) ];
@@ -101,7 +101,7 @@
           };
         };
         "289070" = {
-          enable = host == "roselia";
+          enable = false;
           name = "Sid Meier's Civilization® VI";
           compatTool = pkgs.dwproton-bin;
           wrappers = [ (lib.getExe pkgs.gamemode) ];
