@@ -148,6 +148,7 @@
       timeout = 1;
       limine = {
         enable = true;
+        enableNg = true;
         maxGenerations = 10;
         secureBoot = {
           enable = true;
