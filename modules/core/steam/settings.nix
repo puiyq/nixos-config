@@ -7,21 +7,25 @@
 }:
 {
   programs.steam = {
-    package = pkgs.steam.override {
-      extraProfile = ''
-        export PROTON_USE_NTSYNC=1
-        export PROTON_DXVK_LOWLATENCY=1
-      '';
-      buildFHSEnv =
-        args:
-        pkgs.buildFHSEnv (
-          args
-          // {
-            multiPkgs =
-              pkgs: builtins.filter (p: (p.pname or p.name or "") != "networkmanager") (args.multiPkgs pkgs);
-          }
-        );
-    };
+    package = pkgs.steam.override (
+      {
+        extraProfile = ''
+          export PROTON_USE_NTSYNC=1
+          export PROTON_DXVK_LOWLATENCY=1
+        '';
+      }
+      // lib.optionalAttrs (host == "roselia") {
+        buildFHSEnv =
+          args:
+          pkgs.buildFHSEnv (
+            args
+            // {
+              targetPkgs =
+                pkgs: builtins.filter (p: (p.pname or p.name or "") != "networkmanager") (args.targetPkgs pkgs);
+            }
+          );
+      }
+    );
     config = {
       enable = true;
       onSteamRunning = "close";
