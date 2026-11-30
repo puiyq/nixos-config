@@ -32,7 +32,25 @@ in
       RestartSec = 5;
       TimeoutStopSec = 30;
       NoNewPrivileges = true;
+      AmbientCapabilities = "";
+      CapabilityBoundingSet = "";
       PrivateTmp = true;
+      ProtectSystem = "strict";
+      ProtectHome = "read-only";
+      StateDirectory = "gslapper";
+      CacheDirectory = "gstreamer-1.0";
+      RestrictAddressFamilies = [ "AF_UNIX" ];
+      ProtectKernelTunables = true;
+      ProtectKernelModules = true;
+      ProtectKernelLogs = true;
+      ProtectControlGroups = true;
+      ProtectClock = true;
+      ProtectHostname = true;
+      RestrictSUIDSGID = true;
+      RestrictRealtime = true;
+      RestrictNamespaces = true;
+      LockPersonality = true;
+      SystemCallArchitectures = "native";
     };
   };
 }

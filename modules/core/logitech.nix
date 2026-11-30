@@ -76,6 +76,26 @@
       Type = "simple";
       ExecStart = lib.getExe pkgs.logiops;
       User = "root";
+      AmbientCapabilities = "";
+      CapabilityBoundingSet = "";
+      MemoryDenyWriteExecute = true;
+      ProtectSystem = "strict";
+      ProtectHome = true;
+      ProtectKernelTunables = true;
+      ProtectKernelModules = true;
+      ProtectKernelLogs = true;
+      ProtectControlGroups = true;
+      ProtectClock = true;
+      ProtectHostname = true;
+      RestrictSUIDSGID = true;
+      RestrictRealtime = true;
+      RestrictNamespaces = true;
+      RestrictAddressFamilies = [
+        "AF_UNIX"
+        "AF_NETLINK"
+      ];
+      LockPersonality = true;
+      SystemCallArchitectures = "native";
     };
   };
 }
