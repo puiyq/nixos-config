@@ -1,7 +1,7 @@
 {
   pkgs,
   lib,
-  host,
+  hostname,
   ...
 }:
 {
@@ -11,7 +11,7 @@
     systemd.enable = true;
 
     settings = {
-      accessibility = lib.optionalAttrs (host == "roselia") {
+      accessibility = lib.optionalAttrs (hostname == "roselia") {
         ui_scale = 1.35;
       };
 
@@ -33,14 +33,14 @@
           font_weight = 700;
           margin_edge = 5;
           margin_ends = 0;
-          scale = if host == "roselia" then 1.55 else 1.15;
+          scale = if hostname == "roselia" then 1.55 else 1.15;
           shadow = false;
           start = [
             "tray"
             "group:g2"
             "group:g1"
           ];
-          thickness = if host == "roselia" then 60 else 45;
+          thickness = if hostname == "roselia" then 60 else 45;
           widget_spacing = 8;
 
           capsule_group = [
@@ -59,7 +59,7 @@
             {
               fill = "surface_container";
               id = "g2";
-              members = lib.optional (host == "popipa") "network" ++ [ "bluetooth" ];
+              members = lib.optional (hostname == "popipa") "network" ++ [ "bluetooth" ];
               opacity = 1.0;
               padding = 6.0;
             }
@@ -78,7 +78,7 @@
         };
       };
 
-      brightness = lib.optionalAttrs (host == "roselia") {
+      brightness = lib.optionalAttrs (hostname == "roselia") {
         enable_ddcutil = true;
       };
 
@@ -125,8 +125,8 @@
       };
 
       location = {
-        auto_locate = host == "popipa";
-        address = lib.optionalString (host == "roselia") "Kuching";
+        auto_locate = hostname == "popipa";
+        address = lib.optionalString (hostname == "roselia") "Kuching";
       };
 
       lockscreen = {
@@ -250,7 +250,7 @@
       wallpaper =
         let
           path =
-            if host == "roselia" then
+            if hostname == "roselia" then
               "/home/yukina/Pictures/Wallpapers/Win11Girl_2k.png"
             else
               "~/Pictures/Wallpapers/Win11Girl.png";
@@ -263,7 +263,7 @@
             inherit path;
           };
           monitors =
-            if host == "roselia" then
+            if hostname == "roselia" then
               {
                 "DP-1" = {
                   inherit path;

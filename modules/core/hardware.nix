@@ -1,19 +1,19 @@
 {
   pkgs,
-  host,
+  hostname,
   ...
 }:
 {
   hardware = {
-    facter.reportPath = ../../hosts/${host}/facter.json;
+    facter.reportPath = ../../hosts/${hostname}/facter.json;
     enableRedistributableFirmware = true;
     bluetooth.powerOnBoot = true;
     cpu.amd.updateMicrocode = true;
     block.defaultScheduler = "adios";
     i2c.enable = true;
   };
-  services.lact.enable = host == "roselia";
-  hardware.amdgpu.overdrive.enable = host == "roselia";
+  services.lact.enable = hostname == "roselia";
+  hardware.amdgpu.overdrive.enable = hostname == "roselia";
 
   chaotic.mesa-git = {
     enable = true;

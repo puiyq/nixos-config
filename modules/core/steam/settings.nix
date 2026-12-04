@@ -1,7 +1,7 @@
 {
   pkgs,
   lib,
-  host,
+  hostname,
   username,
   ...
 }:
@@ -14,7 +14,7 @@
           export PROTON_DXVK_LOWLATENCY=1
         '';
       }
-      // lib.optionalAttrs (host == "roselia") {
+      // lib.optionalAttrs (hostname == "roselia") {
         buildFHSEnv =
           args:
           pkgs.buildFHSEnv (
@@ -77,7 +77,7 @@
           };
         };
         "1174180" = {
-          enable = host == "roselia";
+          enable = hostname == "roselia";
           name = "Red Dead Redemption 2";
           compatTool = pkgs.dwproton-bin;
           wrappers = [ (lib.getExe pkgs.gamemode) ];
@@ -137,7 +137,7 @@
       };
       nonSteamApps = {
         "White Album 2" = {
-          enable = host == "popipa";
+          enable = hostname == "popipa";
           id = 2889710772;
           allowOverlay = false;
           compatTool = pkgs.dwproton-bin;

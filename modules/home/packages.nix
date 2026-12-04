@@ -1,9 +1,9 @@
-{ pkgs, host, ... }:
+{ pkgs, hostname, ... }:
 {
   home.packages = with pkgs; [
     # keep-sorted start block=yes
-    (lib.mkIf (host == "popipa") geteduroam)
-    (lycosa.override { zoomFactor = if (host == "roselia") then "1.25" else "1.65"; })
+    (lib.mkIf (hostname == "popipa") geteduroam)
+    (lycosa.override { zoomFactor = if (hostname == "roselia") then "1.25" else "1.65"; })
     (vesktop.override {
       withTTS = false;
       withSystemVencord = true;

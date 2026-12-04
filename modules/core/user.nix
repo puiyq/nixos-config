@@ -1,5 +1,5 @@
 {
-  host,
+  hostname,
   inputs,
   system,
   config,
@@ -16,7 +16,7 @@
     extraSpecialArgs = {
       inherit
         username
-        host
+        hostname
         inputs
         system
         publicKey

@@ -2,7 +2,7 @@
   config,
   pkgs,
   lib,
-  host,
+  hostname,
   ...
 }:
 let
@@ -26,7 +26,7 @@ in
 
     Service = {
       Type = "notify";
-      ExecStart = "${lib.getExe pkgs.gslapper} --systemd -r 60 -o \"no-audio loop\" '*' ${config.home.homeDirectory}/Videos/Wallpapers/${wallpapers.${host}}";
+      ExecStart = "${lib.getExe pkgs.gslapper} --systemd -r 60 -o \"no-audio loop\" '*' ${config.home.homeDirectory}/Videos/Wallpapers/${wallpapers.${hostname}}";
       ExecReload = "${lib.getExe' pkgs.util-linux "kill"} -HUP $MAINPID";
       Restart = "on-failure";
       RestartSec = 5;

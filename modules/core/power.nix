@@ -1,6 +1,6 @@
-{ host, lib, ... }:
+{ hostname, lib, ... }:
 {
-  services = lib.mkIf (host == "popipa") {
+  services = lib.mkIf (hostname == "popipa") {
     upower.enable = true;
     tlp = {
       enable = true;
@@ -16,5 +16,5 @@
     };
   };
 
-  powerManagement.cpuFreqGovernor = lib.mkIf (host == "roselia") "performance";
+  powerManagement.cpuFreqGovernor = lib.mkIf (hostname == "roselia") "performance";
 }

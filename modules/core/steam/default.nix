@@ -2,7 +2,7 @@
   inputs,
   pkgs,
   lib,
-  host,
+  hostname,
   config,
   ...
 }:
@@ -13,10 +13,10 @@
   ];
 
   hardware.graphics = {
-    enable32Bit = lib.mkOverride 0 (host != "roselia");
-    package32 = lib.mkIf (host == "roselia") (lib.mkOverride 0 pkgs.emptyFile);
+    enable32Bit = lib.mkOverride 0 (hostname != "roselia");
+    package32 = lib.mkIf (hostname == "roselia") (lib.mkOverride 0 pkgs.emptyFile);
   };
-  services.pipewire.alsa.support32Bit = lib.mkForce (host != "roselia");
+  services.pipewire.alsa.support32Bit = lib.mkForce (hostname != "roselia");
 
   programs = {
     steam = {

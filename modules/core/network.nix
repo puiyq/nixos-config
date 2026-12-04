@@ -1,16 +1,16 @@
 {
-  host,
+  hostname,
   ...
 }:
 {
   networking = {
-    hostName = host;
+    hostName = hostname;
 
     useDHCP = false;
-    useNetworkd = host == "roselia";
+    useNetworkd = hostname == "roselia";
     modemmanager.enable = false;
     networkmanager = {
-      enable = host == "popipa";
+      enable = hostname == "popipa";
       dns = "systemd-resolved";
     };
 

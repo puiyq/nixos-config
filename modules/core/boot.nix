@@ -2,7 +2,7 @@
   pkgs,
   config,
   lib,
-  host,
+  hostname,
   ...
 }:
 {
@@ -10,7 +10,7 @@
     kernelPackages = pkgs.linuxPackages_cachyos-lto-znver4;
 
     extraModulePackages = with config.boot.kernelPackages; [
-      (lib.mkIf (host == "roselia") nct6687d)
+      (lib.mkIf (hostname == "roselia") nct6687d)
     ];
 
     kernelParams = [
@@ -42,7 +42,7 @@
       "ntsync"
       "tcp_bbr"
     ]
-    ++ lib.optional (host == "roselia") "nct6683";
+    ++ lib.optional (hostname == "roselia") "nct6683";
 
     kernel.sysctl = {
       "kernel.sysrq" = 244; # REISUB

@@ -1,4 +1,4 @@
-{ host, lib, ... }:
+{ hostname, lib, ... }:
 let
   windowSizes = {
     popipa = {
@@ -12,7 +12,7 @@ let
     };
   };
 
-  windowSize = windowSizes.${host};
+  windowSize = windowSizes.${hostname};
 in
 {
   wayland.windowManager.niri.settings = {

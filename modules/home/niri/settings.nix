@@ -1,4 +1,4 @@
-{ host, ... }:
+{ hostname, ... }:
 let
   outputs = {
     popipa = {
@@ -46,7 +46,7 @@ in
       };
     };
 
-    _children = [ outputs.${host} ];
+    _children = [ outputs.${hostname} ];
 
     layout = {
       gaps = 8;
