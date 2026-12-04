@@ -4,7 +4,6 @@
   system,
   config,
   username,
-  publicKey,
   ...
 }:
 {
@@ -19,7 +18,6 @@
         hostname
         inputs
         system
-        publicKey
         ;
     };
     users.${username} = {

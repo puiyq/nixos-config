@@ -31,14 +31,5 @@
       enable = true;
       useNetworkingTimeServers = true;
     };
-    openssh = {
-      generateHostKeys = true; # generate hostkey without ssh daemon
-      hostKeys = [
-        {
-          type = "ed25519";
-          path = "/etc/ssh/ssh_host_ed25519_key";
-        }
-      ];
-    };
   };
 }

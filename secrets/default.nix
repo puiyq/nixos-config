@@ -27,10 +27,7 @@ in
   sops = {
     defaultSopsFile = ./hosts/popipa.yaml;
 
-    age = {
-      sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
-      keyFile = "/var/lib/sops-nix/keys.txt";
-    };
+    age.keyFile = "/var/lib/sops-nix/keys.txt";
 
     secrets = {
       "popipa/root_password".neededForUsers = true;

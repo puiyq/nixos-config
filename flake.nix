@@ -66,7 +66,6 @@
               inherit inputs withSystem;
               hostname = "popipa";
               username = "kasumi";
-              publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHfVNFWw/UB9jUNgERxhHXAhf50rFTDf1/L+hiOHIxrQ kasumi@popipa";
             };
             modules = [
               ./hosts/popipa
@@ -79,7 +78,6 @@
               inherit inputs withSystem;
               hostname = "roselia";
               username = "yukina";
-              publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOUEquZcAQh+U5zh4GZhlF6tf9wRdj6iFtzqasyPrS4f yukina@roselia";
             };
             modules = [
               ./hosts/roselia

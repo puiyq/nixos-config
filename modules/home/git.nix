@@ -1,8 +1,5 @@
 {
   pkgs,
-  lib,
-  config,
-  publicKey,
   ...
 }:
 let
@@ -35,13 +32,6 @@ in
           default-command = [ "log" ];
           diff-editor = ":builtin";
         };
-        signing = {
-          behavior = "own";
-          backend = "ssh";
-          backends.ssh.allowed-signers = "${config.home.homeDirectory}/.ssh/allowed-signers";
-          key = publicKey;
-        };
-        revsets.git-sign-on-push = "~signed() & mine()";
       };
     };
     git = {
@@ -69,12 +59,6 @@ in
         };
       };
 
-      signing = {
-        format = "ssh";
-        key = publicKey;
-        signByDefault = true;
-        signer = lib.getExe' pkgs.openssh "ssh-keygen";
-      };
       ignores = [
         ".direnv"
         ".venv"
@@ -84,8 +68,4 @@ in
       ];
     };
   };
-
-  home.file.".ssh/allowed-signers".text = ''
-    "${gitUsername} <${gitEmail}>" ${publicKey}
-  '';
 }
