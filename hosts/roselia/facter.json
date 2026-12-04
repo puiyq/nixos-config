@@ -27,8 +27,8 @@
 		},
 		"bluetooth": [
 			{
-				"index": 81,
-				"attached_to": 90,
+				"index": 78,
+				"attached_to": 71,
 				"class_list": ["usb", "bluetooth"],
 				"bus_type": {
 					"hex": "0086",
@@ -61,8 +61,103 @@
 				},
 				"serial": "000000000",
 				"model": "MediaTek Wireless_Device",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-7/1-7:1.2",
-				"sysfs_bus_id": "1-7:1.2",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-7/6-7:1.1",
+				"sysfs_bus_id": "6-7:1.1",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "00e0",
+						"name": "wireless",
+						"value": 224
+					},
+					"interface_subclass": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_protocol": 1,
+					"interface_number": 1,
+					"interface_alternate_setting": 0,
+					"interface_association": {
+						"function_class": {
+							"hex": "00e0",
+							"name": "wireless",
+							"value": 224
+						},
+						"function_subclass": {
+							"hex": "0001",
+							"name": "audio",
+							"value": 1
+						},
+						"function_protocol": 1,
+						"interface_count": 3,
+						"first_interface": 0
+					}
+				},
+				"hotplug": "usb",
+				"driver": "btusb",
+				"driver_module": "btusb",
+				"drivers": ["btusb"],
+				"driver_modules": ["btusb"],
+				"module_alias": "usb:v0E8Dp0616d0100dcEFdsc02dp01icE0isc01ip01in01"
+			},
+			{
+				"index": 91,
+				"attached_to": 71,
+				"class_list": ["usb", "bluetooth"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0115",
+					"name": "Bluetooth Device",
+					"value": 277
+				},
+				"vendor": {
+					"hex": "0e8d",
+					"name": "MediaTek Inc.",
+					"value": 3725
+				},
+				"device": {
+					"hex": "0616",
+					"name": "Wireless_Device",
+					"value": 1558
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "1.00",
+					"value": 0
+				},
+				"serial": "000000000",
+				"model": "MediaTek Wireless_Device",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-7/6-7:1.2",
+				"sysfs_bus_id": "6-7:1.2",
 				"resources": [
 					{
 						"type": "baud",
@@ -122,8 +217,8 @@
 				"module_alias": "usb:v0E8Dp0616d0100dcEFdsc02dp01icE0isc01ip01in02"
 			},
 			{
-				"index": 84,
-				"attached_to": 90,
+				"index": 96,
+				"attached_to": 71,
 				"class_list": ["usb", "bluetooth"],
 				"bus_type": {
 					"hex": "0086",
@@ -156,8 +251,8 @@
 				},
 				"serial": "000000000",
 				"model": "MediaTek Wireless_Device",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-7/1-7:1.0",
-				"sysfs_bus_id": "1-7:1.0",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-7/6-7:1.0",
+				"sysfs_bus_id": "6-7:1.0",
 				"resources": [
 					{
 						"type": "baud",
@@ -215,101 +310,6 @@
 				"drivers": ["btusb"],
 				"driver_modules": ["btusb"],
 				"module_alias": "usb:v0E8Dp0616d0100dcEFdsc02dp01icE0isc01ip01in00"
-			},
-			{
-				"index": 96,
-				"attached_to": 90,
-				"class_list": ["usb", "bluetooth"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0115",
-					"name": "Bluetooth Device",
-					"value": 277
-				},
-				"vendor": {
-					"hex": "0e8d",
-					"name": "MediaTek Inc.",
-					"value": 3725
-				},
-				"device": {
-					"hex": "0616",
-					"name": "Wireless_Device",
-					"value": 1558
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "1.00",
-					"value": 0
-				},
-				"serial": "000000000",
-				"model": "MediaTek Wireless_Device",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-7/1-7:1.1",
-				"sysfs_bus_id": "1-7:1.1",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "00e0",
-						"name": "wireless",
-						"value": 224
-					},
-					"interface_subclass": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_protocol": 1,
-					"interface_number": 1,
-					"interface_alternate_setting": 0,
-					"interface_association": {
-						"function_class": {
-							"hex": "00e0",
-							"name": "wireless",
-							"value": 224
-						},
-						"function_subclass": {
-							"hex": "0001",
-							"name": "audio",
-							"value": 1
-						},
-						"function_protocol": 1,
-						"interface_count": 3,
-						"first_interface": 0
-					}
-				},
-				"hotplug": "usb",
-				"driver": "btusb",
-				"driver_module": "btusb",
-				"drivers": ["btusb"],
-				"driver_modules": ["btusb"],
-				"module_alias": "usb:v0E8Dp0616d0100dcEFdsc02dp01icE0isc01ip01in01"
 			}
 		],
 		"bridge": [
@@ -1526,7 +1526,7 @@
 				"sysfs_id": "/devices/pci0000:00/0000:00:08.1",
 				"sysfs_bus_id": "0000:00:08.1",
 				"sysfs_iommu_group_id": 8,
-				"unix_device_names": ["/dev/input/event9"],
+				"unix_device_names": ["/dev/input/event4"],
 				"detail": {
 					"function": 1,
 					"command": 1031,
@@ -2405,6 +2405,7 @@
 					"spec_store_bypass",
 					"srso",
 					"spectre_v2_user",
+					"tsa",
 					"vmscape"
 				],
 				"power_management": [
@@ -2592,8 +2593,8 @@
 		],
 		"hub": [
 			{
-				"index": 73,
-				"attached_to": 32,
+				"index": 71,
+				"attached_to": 61,
 				"class_list": ["usb", "hub"],
 				"bus_type": {
 					"hex": "0086",
@@ -2611,23 +2612,33 @@
 				},
 				"vendor": {
 					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
 					"value": 7531
 				},
 				"device": {
-					"hex": "0003",
+					"hex": "0002",
 					"name": "xHCI Host Controller",
-					"value": 3
+					"value": 2
 				},
 				"revision": {
 					"hex": "0000",
-					"name": "7.02",
+					"name": "7.03",
 					"value": 0
 				},
-				"serial": "0000:12:00.4",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb6/6-0:1.0",
+				"serial": "0000:10:00.0",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-0:1.0",
 				"sysfs_bus_id": "6-0:1.0",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
 				"detail": {
 					"device_class": {
 						"hex": "0009",
@@ -2639,7 +2650,7 @@
 						"name": "per_interface",
 						"value": 0
 					},
-					"device_protocol": 3,
+					"device_protocol": 1,
 					"interface_class": {
 						"hex": "0009",
 						"name": "hub",
@@ -2659,11 +2670,11 @@
 				"driver_module": "usbcore",
 				"drivers": ["hub"],
 				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0003d0702dc09dsc00dp03ic09isc00ip00in00"
+				"module_alias": "usb:v1D6Bp0002d0703dc09dsc00dp01ic09isc00ip00in00"
 			},
 			{
-				"index": 78,
-				"attached_to": 62,
+				"index": 75,
+				"attached_to": 32,
 				"class_list": ["usb", "hub"],
 				"bus_type": {
 					"hex": "0086",
@@ -2681,7 +2692,7 @@
 				},
 				"vendor": {
 					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
 					"value": 7531
 				},
 				"device": {
@@ -2691,12 +2702,12 @@
 				},
 				"revision": {
 					"hex": "0000",
-					"name": "7.02",
+					"name": "7.03",
 					"value": 0
 				},
-				"serial": "0000:12:00.3",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb3/3-0:1.0",
+				"serial": "0000:12:00.4",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb3/3-0:1.0",
 				"sysfs_bus_id": "3-0:1.0",
 				"resources": [
 					{
@@ -2739,80 +2750,11 @@
 				"driver_module": "usbcore",
 				"drivers": ["hub"],
 				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0002d0702dc09dsc00dp01ic09isc00ip00in00"
-			},
-			{
-				"index": 79,
-				"attached_to": 99,
-				"class_list": ["usb", "hub"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "010a",
-					"name": "Hub",
-					"value": 266
-				},
-				"vendor": {
-					"hex": "174c",
-					"name": "Asmedia",
-					"value": 5964
-				},
-				"device": {
-					"hex": "3074",
-					"name": "ASM107x",
-					"value": 12404
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.01",
-					"value": 0
-				},
-				"model": "Asmedia ASM107x",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb2/2-5/2-5:1.0",
-				"sysfs_bus_id": "2-5:1.0",
-				"detail": {
-					"device_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 3,
-					"interface_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "hub",
-				"driver_module": "usbcore",
-				"drivers": ["hub"],
-				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v174Cp3074d0001dc09dsc00dp03ic09isc00ip00in00"
+				"module_alias": "usb:v1D6Bp0002d0703dc09dsc00dp01ic09isc00ip00in00"
 			},
 			{
 				"index": 80,
-				"attached_to": 35,
+				"attached_to": 61,
 				"class_list": ["usb", "hub"],
 				"bus_type": {
 					"hex": "0086",
@@ -2830,103 +2772,23 @@
 				},
 				"vendor": {
 					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
 					"value": 7531
 				},
 				"device": {
-					"hex": "0002",
+					"hex": "0003",
 					"name": "xHCI Host Controller",
-					"value": 2
+					"value": 3
 				},
 				"revision": {
 					"hex": "0000",
-					"name": "7.02",
+					"name": "7.03",
 					"value": 0
 				},
-				"serial": "0000:13:00.0",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.3/0000:13:00.0/usb7/7-0:1.0",
+				"serial": "0000:10:00.0",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb7/7-0:1.0",
 				"sysfs_bus_id": "7-0:1.0",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "hub",
-				"driver_module": "usbcore",
-				"drivers": ["hub"],
-				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0002d0702dc09dsc00dp01ic09isc00ip00in00"
-			},
-			{
-				"index": 87,
-				"attached_to": 62,
-				"class_list": ["usb", "hub"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "010a",
-					"name": "Hub",
-					"value": 266
-				},
-				"vendor": {
-					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
-					"value": 7531
-				},
-				"device": {
-					"hex": "0003",
-					"name": "xHCI Host Controller",
-					"value": 3
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "7.02",
-					"value": 0
-				},
-				"serial": "0000:12:00.3",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb4/4-0:1.0",
-				"sysfs_bus_id": "4-0:1.0",
 				"detail": {
 					"device_class": {
 						"hex": "0009",
@@ -2958,319 +2820,11 @@
 				"driver_module": "usbcore",
 				"drivers": ["hub"],
 				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0003d0702dc09dsc00dp03ic09isc00ip00in00"
+				"module_alias": "usb:v1D6Bp0003d0703dc09dsc00dp03ic09isc00ip00in00"
 			},
 			{
-				"index": 90,
-				"attached_to": 61,
-				"class_list": ["usb", "hub"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "010a",
-					"name": "Hub",
-					"value": 266
-				},
-				"vendor": {
-					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
-					"value": 7531
-				},
-				"device": {
-					"hex": "0002",
-					"name": "xHCI Host Controller",
-					"value": 2
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "7.02",
-					"value": 0
-				},
-				"serial": "0000:10:00.0",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-0:1.0",
-				"sysfs_bus_id": "1-0:1.0",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "hub",
-				"driver_module": "usbcore",
-				"drivers": ["hub"],
-				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0002d0702dc09dsc00dp01ic09isc00ip00in00"
-			},
-			{
-				"index": 92,
-				"attached_to": 90,
-				"class_list": ["usb", "hub"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "010a",
-					"name": "Hub",
-					"value": 266
-				},
-				"vendor": {
-					"hex": "05e3",
-					"value": 1507
-				},
-				"device": {
-					"hex": "0608",
-					"name": "USB2.0 Hub",
-					"value": 1544
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "60.70",
-					"value": 0
-				},
-				"model": "USB2.0 Hub",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-12/1-12:1.0",
-				"sysfs_bus_id": "1-12:1.0",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "hub",
-				"driver_module": "usbcore",
-				"drivers": ["hub"],
-				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v05E3p0608d6070dc09dsc00dp01ic09isc00ip00in00"
-			},
-			{
-				"index": 94,
-				"attached_to": 32,
-				"class_list": ["usb", "hub"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "010a",
-					"name": "Hub",
-					"value": 266
-				},
-				"vendor": {
-					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
-					"value": 7531
-				},
-				"device": {
-					"hex": "0002",
-					"name": "xHCI Host Controller",
-					"value": 2
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "7.02",
-					"value": 0
-				},
-				"serial": "0000:12:00.4",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb5/5-0:1.0",
-				"sysfs_bus_id": "5-0:1.0",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "hub",
-				"driver_module": "usbcore",
-				"drivers": ["hub"],
-				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0002d0702dc09dsc00dp01ic09isc00ip00in00"
-			},
-			{
-				"index": 99,
-				"attached_to": 61,
-				"class_list": ["usb", "hub"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "010a",
-					"name": "Hub",
-					"value": 266
-				},
-				"vendor": {
-					"hex": "1d6b",
-					"name": "Linux 7.2.9-cachyos xhci-hcd",
-					"value": 7531
-				},
-				"device": {
-					"hex": "0003",
-					"name": "xHCI Host Controller",
-					"value": 3
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "7.02",
-					"value": 0
-				},
-				"serial": "0000:10:00.0",
-				"model": "Linux 7.2.9-cachyos xhci-hcd xHCI Host Controller",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb2/2-0:1.0",
-				"sysfs_bus_id": "2-0:1.0",
-				"detail": {
-					"device_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 3,
-					"interface_class": {
-						"hex": "0009",
-						"name": "hub",
-						"value": 9
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "hub",
-				"driver_module": "usbcore",
-				"drivers": ["hub"],
-				"driver_modules": ["usbcore"],
-				"module_alias": "usb:v1D6Bp0003d0702dc09dsc00dp03ic09isc00ip00in00"
-			},
-			{
-				"index": 100,
-				"attached_to": 90,
+				"index": 81,
+				"attached_to": 71,
 				"class_list": ["usb", "hub"],
 				"bus_type": {
 					"hex": "0086",
@@ -3302,8 +2856,8 @@
 					"value": 0
 				},
 				"model": "Asmedia ASM107x",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-5/1-5:1.0",
-				"sysfs_bus_id": "1-5:1.0",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-5/6-5:1.0",
+				"sysfs_bus_id": "6-5:1.0",
 				"resources": [
 					{
 						"type": "baud",
@@ -3346,12 +2900,459 @@
 				"drivers": ["hub"],
 				"driver_modules": ["usbcore"],
 				"module_alias": "usb:v174Cp2074d0001dc09dsc00dp02ic09isc00ip02in00"
+			},
+			{
+				"index": 84,
+				"attached_to": 32,
+				"class_list": ["usb", "hub"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "010a",
+					"name": "Hub",
+					"value": 266
+				},
+				"vendor": {
+					"hex": "1d6b",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
+					"value": 7531
+				},
+				"device": {
+					"hex": "0003",
+					"name": "xHCI Host Controller",
+					"value": 3
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "7.03",
+					"value": 0
+				},
+				"serial": "0000:12:00.4",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb4/4-0:1.0",
+				"sysfs_bus_id": "4-0:1.0",
+				"detail": {
+					"device_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 3,
+					"interface_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "hub",
+				"driver_module": "usbcore",
+				"drivers": ["hub"],
+				"driver_modules": ["usbcore"],
+				"module_alias": "usb:v1D6Bp0003d0703dc09dsc00dp03ic09isc00ip00in00"
+			},
+			{
+				"index": 87,
+				"attached_to": 80,
+				"class_list": ["usb", "hub"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "010a",
+					"name": "Hub",
+					"value": 266
+				},
+				"vendor": {
+					"hex": "174c",
+					"name": "Asmedia",
+					"value": 5964
+				},
+				"device": {
+					"hex": "3074",
+					"name": "ASM107x",
+					"value": 12404
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.01",
+					"value": 0
+				},
+				"model": "Asmedia ASM107x",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb7/7-5/7-5:1.0",
+				"sysfs_bus_id": "7-5:1.0",
+				"detail": {
+					"device_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 3,
+					"interface_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "hub",
+				"driver_module": "usbcore",
+				"drivers": ["hub"],
+				"driver_modules": ["usbcore"],
+				"module_alias": "usb:v174Cp3074d0001dc09dsc00dp03ic09isc00ip00in00"
+			},
+			{
+				"index": 89,
+				"attached_to": 62,
+				"class_list": ["usb", "hub"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "010a",
+					"name": "Hub",
+					"value": 266
+				},
+				"vendor": {
+					"hex": "1d6b",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
+					"value": 7531
+				},
+				"device": {
+					"hex": "0002",
+					"name": "xHCI Host Controller",
+					"value": 2
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "7.03",
+					"value": 0
+				},
+				"serial": "0000:12:00.3",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb1/1-0:1.0",
+				"sysfs_bus_id": "1-0:1.0",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "hub",
+				"driver_module": "usbcore",
+				"drivers": ["hub"],
+				"driver_modules": ["usbcore"],
+				"module_alias": "usb:v1D6Bp0002d0703dc09dsc00dp01ic09isc00ip00in00"
+			},
+			{
+				"index": 93,
+				"attached_to": 35,
+				"class_list": ["usb", "hub"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "010a",
+					"name": "Hub",
+					"value": 266
+				},
+				"vendor": {
+					"hex": "1d6b",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
+					"value": 7531
+				},
+				"device": {
+					"hex": "0002",
+					"name": "xHCI Host Controller",
+					"value": 2
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "7.03",
+					"value": 0
+				},
+				"serial": "0000:13:00.0",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.3/0000:13:00.0/usb5/5-0:1.0",
+				"sysfs_bus_id": "5-0:1.0",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "hub",
+				"driver_module": "usbcore",
+				"drivers": ["hub"],
+				"driver_modules": ["usbcore"],
+				"module_alias": "usb:v1D6Bp0002d0703dc09dsc00dp01ic09isc00ip00in00"
+			},
+			{
+				"index": 98,
+				"attached_to": 62,
+				"class_list": ["usb", "hub"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "010a",
+					"name": "Hub",
+					"value": 266
+				},
+				"vendor": {
+					"hex": "1d6b",
+					"name": "Linux 7.3.7-cachyos xhci-hcd",
+					"value": 7531
+				},
+				"device": {
+					"hex": "0003",
+					"name": "xHCI Host Controller",
+					"value": 3
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "7.03",
+					"value": 0
+				},
+				"serial": "0000:12:00.3",
+				"model": "Linux 7.3.7-cachyos xhci-hcd xHCI Host Controller",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb2/2-0:1.0",
+				"sysfs_bus_id": "2-0:1.0",
+				"detail": {
+					"device_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 3,
+					"interface_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "hub",
+				"driver_module": "usbcore",
+				"drivers": ["hub"],
+				"driver_modules": ["usbcore"],
+				"module_alias": "usb:v1D6Bp0003d0703dc09dsc00dp03ic09isc00ip00in00"
+			},
+			{
+				"index": 99,
+				"attached_to": 71,
+				"class_list": ["usb", "hub"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "010a",
+					"name": "Hub",
+					"value": 266
+				},
+				"vendor": {
+					"hex": "05e3",
+					"value": 1507
+				},
+				"device": {
+					"hex": "0608",
+					"name": "USB2.0 Hub",
+					"value": 1544
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "60.70",
+					"value": 0
+				},
+				"model": "USB2.0 Hub",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-12/6-12:1.0",
+				"sysfs_bus_id": "6-12:1.0",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0009",
+						"name": "hub",
+						"value": 9
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "hub",
+				"driver_module": "usbcore",
+				"drivers": ["hub"],
+				"driver_modules": ["usbcore"],
+				"module_alias": "usb:v05E3p0608d6070dc09dsc00dp01ic09isc00ip00in00"
 			}
 		],
 		"keyboard": [
 			{
-				"index": 72,
-				"attached_to": 94,
+				"index": 77,
+				"attached_to": 81,
 				"class_list": ["keyboard", "usb"],
 				"bus_type": {
 					"hex": "0086",
@@ -3389,13 +3390,105 @@
 				},
 				"serial": "18004D0011717HHWC",
 				"model": "BY Tech HERO 84 HE",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb5/5-1/5-1:1.0",
-				"sysfs_bus_id": "5-1:1.0",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-5/6-5.3/6-5.3:1.1",
+				"sysfs_bus_id": "6-5.3:1.1",
+				"unix_device_names": ["/dev/input/mice"],
+				"unix_device_name2": "/dev/input/mouse1",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 0,
+					"interface_class": {
+						"hex": "0003",
+						"name": "hid",
+						"value": 3
+					},
+					"interface_subclass": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_protocol": 1,
+					"interface_number": 1,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "usbhid",
+				"driver_module": "usbhid",
+				"drivers": ["usbhid"],
+				"driver_modules": ["usbhid"],
+				"driver_info": {
+					"type": "keyboard",
+					"xkb_rules": "xfree86",
+					"xkb_model": "pc104"
+				},
+				"module_alias": "usb:v372Ep103Ed0216dc00dsc00dp00ic03isc01ip01in01"
+			},
+			{
+				"index": 95,
+				"attached_to": 81,
+				"class_list": ["keyboard", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0108",
+					"name": "Keyboard",
+					"value": 264
+				},
+				"sub_class": {
+					"hex": "0000",
+					"name": "Keyboard",
+					"value": 0
+				},
+				"vendor": {
+					"hex": "372e",
+					"name": "BY Tech",
+					"value": 14126
+				},
+				"device": {
+					"hex": "103e",
+					"name": "HERO 84 HE",
+					"value": 4158
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "2.16",
+					"value": 0
+				},
+				"serial": "18004D0011717HHWC",
+				"model": "BY Tech HERO 84 HE",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-5/6-5.3/6-5.3:1.0",
+				"sysfs_bus_id": "6-5.3:1.0",
 				"unix_device_names": [
 					"/dev/input/by-id/usb-BY_Tech_HERO_84_HE_18004D0011717HHWC-event-kbd",
-					"/dev/input/by-path/pci-0000:12:00.4-usb-0:1:1.0-event-kbd",
-					"/dev/input/by-path/pci-0000:12:00.4-usbv2-0:1:1.0-event-kbd",
-					"/dev/input/event2"
+					"/dev/input/by-path/pci-0000:10:00.0-usb-0:5.3:1.0-event-kbd",
+					"/dev/input/by-path/pci-0000:10:00.0-usbv2-0:5.3:1.0-event-kbd",
+					"/dev/input/event5"
 				],
 				"resources": [
 					{
@@ -3444,98 +3537,6 @@
 					"xkb_model": "pc104"
 				},
 				"module_alias": "usb:v372Ep103Ed0216dc00dsc00dp00ic03isc01ip01in00"
-			},
-			{
-				"index": 86,
-				"attached_to": 94,
-				"class_list": ["keyboard", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0108",
-					"name": "Keyboard",
-					"value": 264
-				},
-				"sub_class": {
-					"hex": "0000",
-					"name": "Keyboard",
-					"value": 0
-				},
-				"vendor": {
-					"hex": "372e",
-					"name": "BY Tech",
-					"value": 14126
-				},
-				"device": {
-					"hex": "103e",
-					"name": "HERO 84 HE",
-					"value": 4158
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "2.16",
-					"value": 0
-				},
-				"serial": "18004D0011717HHWC",
-				"model": "BY Tech HERO 84 HE",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb5/5-1/5-1:1.1",
-				"sysfs_bus_id": "5-1:1.1",
-				"unix_device_names": ["/dev/input/mice"],
-				"unix_device_name2": "/dev/input/mouse0",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 0,
-					"interface_class": {
-						"hex": "0003",
-						"name": "hid",
-						"value": 3
-					},
-					"interface_subclass": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_protocol": 1,
-					"interface_number": 1,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "usbhid",
-				"driver_module": "usbhid",
-				"drivers": ["usbhid"],
-				"driver_modules": ["usbhid"],
-				"driver_info": {
-					"type": "keyboard",
-					"xkb_rules": "xfree86",
-					"xkb_model": "pc104"
-				},
-				"module_alias": "usb:v372Ep103Ed0216dc00dsc00dp00ic03isc01ip01in01"
 			}
 		],
 		"memory": [
@@ -3759,8 +3760,8 @@
 		],
 		"mouse": [
 			{
-				"index": 83,
-				"attached_to": 90,
+				"index": 94,
+				"attached_to": 71,
 				"class_list": ["mouse", "usb"],
 				"bus_type": {
 					"hex": "0086",
@@ -3799,10 +3800,10 @@
 				"compat_vendor": "Unknown",
 				"compat_device": "Generic USB Mouse",
 				"model": "HUAWEI Mouse CD26 SE",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-3/1-3:1.0",
-				"sysfs_bus_id": "1-3:1.0",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-3/6-3:1.0",
+				"sysfs_bus_id": "6-3:1.0",
 				"unix_device_names": ["/dev/input/mice"],
-				"unix_device_name2": "/dev/input/mouse1",
+				"unix_device_name2": "/dev/input/mouse0",
 				"resources": [
 					{
 						"type": "baud",
@@ -4442,8 +4443,8 @@
 				"module_alias": "pci:v00001002d0000AB40sv00001002sd0000AB40bc04sc03i00"
 			},
 			{
-				"index": 71,
-				"attached_to": 90,
+				"index": 72,
+				"attached_to": 71,
 				"class_list": ["sound", "usb"],
 				"bus_type": {
 					"hex": "0086",
@@ -4480,673 +4481,8 @@
 					"value": 0
 				},
 				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.4",
-				"sysfs_bus_id": "1-6:1.4",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"interface_protocol": 32,
-					"interface_number": 4,
-					"interface_alternate_setting": 0,
-					"interface_association": {
-						"function_class": {
-							"hex": "0001",
-							"name": "audio",
-							"value": 1
-						},
-						"function_subclass": {
-							"hex": "0000",
-							"name": "per_interface",
-							"value": 0
-						},
-						"function_protocol": 32,
-						"interface_count": 7,
-						"first_interface": 0
-					}
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in04"
-			},
-			{
-				"index": 74,
-				"attached_to": 90,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "0db0",
-					"name": "Generic",
-					"value": 3504
-				},
-				"device": {
-					"hex": "7696",
-					"name": "USB Audio",
-					"value": 30358
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.02",
-					"value": 0
-				},
-				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.2",
-				"sysfs_bus_id": "1-6:1.2",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"interface_protocol": 32,
-					"interface_number": 2,
-					"interface_alternate_setting": 0,
-					"interface_association": {
-						"function_class": {
-							"hex": "0001",
-							"name": "audio",
-							"value": 1
-						},
-						"function_subclass": {
-							"hex": "0000",
-							"name": "per_interface",
-							"value": 0
-						},
-						"function_protocol": 32,
-						"interface_count": 7,
-						"first_interface": 0
-					}
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in02"
-			},
-			{
-				"index": 76,
-				"attached_to": 78,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "041e",
-					"name": "Creative Labs",
-					"value": 1054
-				},
-				"device": {
-					"hex": "329d",
-					"name": "Sound Blaster GS5",
-					"value": 12957
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "25.00",
-					"value": 0
-				},
-				"serial": "MF8470",
-				"model": "Creative Sound Blaster GS5",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb3/3-2/3-2:1.1",
-				"sysfs_bus_id": "3-2:1.1",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 12000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 0,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_protocol": 0,
-					"interface_number": 1,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v041Ep329Dd2500dc00dsc00dp00ic01isc01ip00in01"
-			},
-			{
-				"index": 77,
-				"attached_to": 90,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "0db0",
-					"name": "Generic",
-					"value": 3504
-				},
-				"device": {
-					"hex": "7696",
-					"name": "USB Audio",
-					"value": 30358
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.02",
-					"value": 0
-				},
-				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.0",
-				"sysfs_bus_id": "1-6:1.0",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_protocol": 32,
-					"interface_number": 0,
-					"interface_alternate_setting": 0,
-					"interface_association": {
-						"function_class": {
-							"hex": "0001",
-							"name": "audio",
-							"value": 1
-						},
-						"function_subclass": {
-							"hex": "0000",
-							"name": "per_interface",
-							"value": 0
-						},
-						"function_protocol": 32,
-						"interface_count": 7,
-						"first_interface": 0
-					}
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc01ip20in00"
-			},
-			{
-				"index": 85,
-				"attached_to": 90,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "0db0",
-					"name": "Generic",
-					"value": 3504
-				},
-				"device": {
-					"hex": "7696",
-					"name": "USB Audio",
-					"value": 30358
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.02",
-					"value": 0
-				},
-				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.5",
-				"sysfs_bus_id": "1-6:1.5",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"interface_protocol": 32,
-					"interface_number": 5,
-					"interface_alternate_setting": 0,
-					"interface_association": {
-						"function_class": {
-							"hex": "0001",
-							"name": "audio",
-							"value": 1
-						},
-						"function_subclass": {
-							"hex": "0000",
-							"name": "per_interface",
-							"value": 0
-						},
-						"function_protocol": 32,
-						"interface_count": 7,
-						"first_interface": 0
-					}
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in05"
-			},
-			{
-				"index": 88,
-				"attached_to": 90,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "0db0",
-					"name": "Generic",
-					"value": 3504
-				},
-				"device": {
-					"hex": "7696",
-					"name": "USB Audio",
-					"value": 30358
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.02",
-					"value": 0
-				},
-				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.3",
-				"sysfs_bus_id": "1-6:1.3",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"interface_protocol": 32,
-					"interface_number": 3,
-					"interface_alternate_setting": 0,
-					"interface_association": {
-						"function_class": {
-							"hex": "0001",
-							"name": "audio",
-							"value": 1
-						},
-						"function_subclass": {
-							"hex": "0000",
-							"name": "per_interface",
-							"value": 0
-						},
-						"function_protocol": 32,
-						"interface_count": 7,
-						"first_interface": 0
-					}
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in03"
-			},
-			{
-				"index": 89,
-				"attached_to": 78,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "041e",
-					"name": "Creative Labs",
-					"value": 1054
-				},
-				"device": {
-					"hex": "329d",
-					"name": "Sound Blaster GS5",
-					"value": 12957
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "25.00",
-					"value": 0
-				},
-				"serial": "MF8470",
-				"model": "Creative Sound Blaster GS5",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb3/3-2/3-2:1.2",
-				"sysfs_bus_id": "3-2:1.2",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 12000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 0,
-					"interface_class": {
-						"hex": "0001",
-						"name": "audio",
-						"value": 1
-					},
-					"interface_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"interface_protocol": 0,
-					"interface_number": 2,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "snd-usb-audio",
-				"driver_module": "snd_usb_audio",
-				"drivers": ["snd-usb-audio"],
-				"driver_modules": ["snd_usb_audio"],
-				"module_alias": "usb:v041Ep329Dd2500dc00dsc00dp00ic01isc02ip00in02"
-			},
-			{
-				"index": 91,
-				"attached_to": 90,
-				"class_list": ["sound", "usb"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0004",
-					"name": "Multimedia controller",
-					"value": 4
-				},
-				"sub_class": {
-					"hex": "0001",
-					"name": "Multimedia audio controller",
-					"value": 1
-				},
-				"vendor": {
-					"hex": "0db0",
-					"name": "Generic",
-					"value": 3504
-				},
-				"device": {
-					"hex": "7696",
-					"name": "USB Audio",
-					"value": 30358
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.02",
-					"value": 0
-				},
-				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.1",
-				"sysfs_bus_id": "1-6:1.1",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.1",
+				"sysfs_bus_id": "6-6:1.1",
 				"resources": [
 					{
 						"type": "baud",
@@ -5206,8 +4542,93 @@
 				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in01"
 			},
 			{
-				"index": 97,
-				"attached_to": 90,
+				"index": 73,
+				"attached_to": 89,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "041e",
+					"name": "Creative Labs",
+					"value": 1054
+				},
+				"device": {
+					"hex": "329d",
+					"name": "Sound Blaster GS5",
+					"value": 12957
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "25.00",
+					"value": 0
+				},
+				"serial": "MF8470",
+				"model": "Creative Sound Blaster GS5",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb1/1-2/1-2:1.2",
+				"sysfs_bus_id": "1-2:1.2",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 12000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 0,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"interface_protocol": 0,
+					"interface_number": 2,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v041Ep329Dd2500dc00dsc00dp00ic01isc02ip00in02"
+			},
+			{
+				"index": 79,
+				"attached_to": 71,
 				"class_list": ["sound", "usb"],
 				"bus_type": {
 					"hex": "0086",
@@ -5244,8 +4665,8 @@
 					"value": 0
 				},
 				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.6",
-				"sysfs_bus_id": "1-6:1.6",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.6",
+				"sysfs_bus_id": "6-6:1.6",
 				"resources": [
 					{
 						"type": "baud",
@@ -5303,6 +4724,586 @@
 				"drivers": ["snd-usb-audio"],
 				"driver_modules": ["snd_usb_audio"],
 				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in06"
+			},
+			{
+				"index": 82,
+				"attached_to": 71,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "0db0",
+					"name": "Generic",
+					"value": 3504
+				},
+				"device": {
+					"hex": "7696",
+					"name": "USB Audio",
+					"value": 30358
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.02",
+					"value": 0
+				},
+				"model": "Generic USB Audio",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.4",
+				"sysfs_bus_id": "6-6:1.4",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"interface_protocol": 32,
+					"interface_number": 4,
+					"interface_alternate_setting": 0,
+					"interface_association": {
+						"function_class": {
+							"hex": "0001",
+							"name": "audio",
+							"value": 1
+						},
+						"function_subclass": {
+							"hex": "0000",
+							"name": "per_interface",
+							"value": 0
+						},
+						"function_protocol": 32,
+						"interface_count": 7,
+						"first_interface": 0
+					}
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in04"
+			},
+			{
+				"index": 85,
+				"attached_to": 71,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "0db0",
+					"name": "Generic",
+					"value": 3504
+				},
+				"device": {
+					"hex": "7696",
+					"name": "USB Audio",
+					"value": 30358
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.02",
+					"value": 0
+				},
+				"model": "Generic USB Audio",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.2",
+				"sysfs_bus_id": "6-6:1.2",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"interface_protocol": 32,
+					"interface_number": 2,
+					"interface_alternate_setting": 0,
+					"interface_association": {
+						"function_class": {
+							"hex": "0001",
+							"name": "audio",
+							"value": 1
+						},
+						"function_subclass": {
+							"hex": "0000",
+							"name": "per_interface",
+							"value": 0
+						},
+						"function_protocol": 32,
+						"interface_count": 7,
+						"first_interface": 0
+					}
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in02"
+			},
+			{
+				"index": 86,
+				"attached_to": 71,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "0db0",
+					"name": "Generic",
+					"value": 3504
+				},
+				"device": {
+					"hex": "7696",
+					"name": "USB Audio",
+					"value": 30358
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.02",
+					"value": 0
+				},
+				"model": "Generic USB Audio",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.0",
+				"sysfs_bus_id": "6-6:1.0",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_protocol": 32,
+					"interface_number": 0,
+					"interface_alternate_setting": 0,
+					"interface_association": {
+						"function_class": {
+							"hex": "0001",
+							"name": "audio",
+							"value": 1
+						},
+						"function_subclass": {
+							"hex": "0000",
+							"name": "per_interface",
+							"value": 0
+						},
+						"function_protocol": 32,
+						"interface_count": 7,
+						"first_interface": 0
+					}
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc01ip20in00"
+			},
+			{
+				"index": 88,
+				"attached_to": 89,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "041e",
+					"name": "Creative Labs",
+					"value": 1054
+				},
+				"device": {
+					"hex": "329d",
+					"name": "Sound Blaster GS5",
+					"value": 12957
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "25.00",
+					"value": 0
+				},
+				"serial": "MF8470",
+				"model": "Creative Sound Blaster GS5",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb1/1-2/1-2:1.1",
+				"sysfs_bus_id": "1-2:1.1",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 12000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 0,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_protocol": 0,
+					"interface_number": 1,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v041Ep329Dd2500dc00dsc00dp00ic01isc01ip00in01"
+			},
+			{
+				"index": 97,
+				"attached_to": 71,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "0db0",
+					"name": "Generic",
+					"value": 3504
+				},
+				"device": {
+					"hex": "7696",
+					"name": "USB Audio",
+					"value": 30358
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.02",
+					"value": 0
+				},
+				"model": "Generic USB Audio",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.5",
+				"sysfs_bus_id": "6-6:1.5",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"interface_protocol": 32,
+					"interface_number": 5,
+					"interface_alternate_setting": 0,
+					"interface_association": {
+						"function_class": {
+							"hex": "0001",
+							"name": "audio",
+							"value": 1
+						},
+						"function_subclass": {
+							"hex": "0000",
+							"name": "per_interface",
+							"value": 0
+						},
+						"function_protocol": 32,
+						"interface_count": 7,
+						"first_interface": 0
+					}
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in05"
+			},
+			{
+				"index": 100,
+				"attached_to": 71,
+				"class_list": ["sound", "usb"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0004",
+					"name": "Multimedia controller",
+					"value": 4
+				},
+				"sub_class": {
+					"hex": "0001",
+					"name": "Multimedia audio controller",
+					"value": 1
+				},
+				"vendor": {
+					"hex": "0db0",
+					"name": "Generic",
+					"value": 3504
+				},
+				"device": {
+					"hex": "7696",
+					"name": "USB Audio",
+					"value": 30358
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.02",
+					"value": 0
+				},
+				"model": "Generic USB Audio",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.3",
+				"sysfs_bus_id": "6-6:1.3",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0001",
+						"name": "audio",
+						"value": 1
+					},
+					"interface_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"interface_protocol": 32,
+					"interface_number": 3,
+					"interface_alternate_setting": 0,
+					"interface_association": {
+						"function_class": {
+							"hex": "0001",
+							"name": "audio",
+							"value": 1
+						},
+						"function_subclass": {
+							"hex": "0000",
+							"name": "per_interface",
+							"value": 0
+						},
+						"function_protocol": 32,
+						"interface_count": 7,
+						"first_interface": 0
+					}
+				},
+				"hotplug": "usb",
+				"driver": "snd-usb-audio",
+				"driver_module": "snd_usb_audio",
+				"drivers": ["snd-usb-audio"],
+				"driver_modules": ["snd_usb_audio"],
+				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic01isc02ip20in03"
 			}
 		],
 		"storage_controller": [
@@ -5539,8 +5540,183 @@
 		},
 		"usb": [
 			{
-				"index": 75,
-				"attached_to": 90,
+				"index": 74,
+				"attached_to": 89,
+				"class_list": ["usb", "unknown"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0000",
+					"name": "Unclassified device",
+					"value": 0
+				},
+				"sub_class": {
+					"hex": "0000",
+					"name": "Unclassified device",
+					"value": 0
+				},
+				"vendor": {
+					"hex": "041e",
+					"name": "Creative Labs",
+					"value": 1054
+				},
+				"device": {
+					"hex": "329d",
+					"name": "Sound Blaster GS5",
+					"value": 12957
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "25.00",
+					"value": 0
+				},
+				"serial": "MF8470",
+				"model": "Creative Sound Blaster GS5",
+				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb1/1-2/1-2:1.0",
+				"sysfs_bus_id": "1-2:1.0",
+				"unix_device_names": [
+					"/dev/input/by-id/usb-Creative_Technology_Ltd_Sound_Blaster_GS5_MF8470-event-if00",
+					"/dev/input/by-path/pci-0000:12:00.3-usb-0:2:1.0-event",
+					"/dev/input/by-path/pci-0000:12:00.3-usbv2-0:2:1.0-event",
+					"/dev/input/event2"
+				],
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 12000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 0,
+					"interface_class": {
+						"hex": "0003",
+						"name": "hid",
+						"value": 3
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 0,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "usbhid",
+				"driver_module": "usbhid",
+				"drivers": ["usbhid"],
+				"driver_modules": ["usbhid"],
+				"module_alias": "usb:v041Ep329Dd2500dc00dsc00dp00ic03isc00ip00in00"
+			},
+			{
+				"index": 76,
+				"attached_to": 71,
+				"class_list": ["usb", "unknown"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0000",
+					"name": "Unclassified device",
+					"value": 0
+				},
+				"sub_class": {
+					"hex": "0000",
+					"name": "Unclassified device",
+					"value": 0
+				},
+				"vendor": {
+					"hex": "12d1",
+					"name": "HUAWEI",
+					"value": 4817
+				},
+				"device": {
+					"hex": "10d1",
+					"name": "HUAWEI Mouse CD26 SE",
+					"value": 4305
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "1.11",
+					"value": 0
+				},
+				"model": "HUAWEI Mouse CD26 SE",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-3/6-3:1.1",
+				"sysfs_bus_id": "6-3:1.1",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 12000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"device_protocol": 0,
+					"interface_class": {
+						"hex": "0003",
+						"name": "hid",
+						"value": 3
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 1,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "usbhid",
+				"driver_module": "usbhid",
+				"drivers": ["usbhid"],
+				"driver_modules": ["usbhid"],
+				"module_alias": "usb:v12D1p10D1d0111dc00dsc00dp00ic03isc00ip00in01"
+			},
+			{
+				"index": 83,
+				"attached_to": 71,
 				"class_list": ["usb", "unknown"],
 				"bus_type": {
 					"hex": "0086",
@@ -5578,8 +5754,8 @@
 				},
 				"serial": "7D7622120206",
 				"model": "MSI MYSTIC LIGHT",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-10/1-10:1.0",
-				"sysfs_bus_id": "1-10:1.0",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-10/6-10:1.0",
+				"sysfs_bus_id": "6-10:1.0",
 				"unix_device_names": [
 					"/dev/input/by-id/usb-MSI_MYSTIC_LIGHT_7D7622120206-event-if00",
 					"/dev/input/by-path/pci-0000:10:00.0-usb-0:10:1.0-event",
@@ -5630,267 +5806,8 @@
 				"module_alias": "usb:v1462p7D76d0001dc00dsc00dp00ic03isc00ip00in00"
 			},
 			{
-				"index": 82,
-				"attached_to": 90,
-				"class_list": ["usb", "unknown"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0000",
-					"name": "Unclassified device",
-					"value": 0
-				},
-				"sub_class": {
-					"hex": "0000",
-					"name": "Unclassified device",
-					"value": 0
-				},
-				"vendor": {
-					"hex": "0db0",
-					"name": "Generic",
-					"value": 3504
-				},
-				"device": {
-					"hex": "7696",
-					"name": "USB Audio",
-					"value": 30358
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "0.02",
-					"value": 0
-				},
-				"model": "Generic USB Audio",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-6/1-6:1.7",
-				"sysfs_bus_id": "1-6:1.7",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 480000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "00ef",
-						"name": "miscellaneous",
-						"value": 239
-					},
-					"device_subclass": {
-						"hex": "0002",
-						"name": "comm",
-						"value": 2
-					},
-					"device_protocol": 1,
-					"interface_class": {
-						"hex": "0003",
-						"name": "hid",
-						"value": 3
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 7,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "usbhid",
-				"driver_module": "usbhid",
-				"drivers": ["usbhid"],
-				"driver_modules": ["usbhid"],
-				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic03isc00ip00in07"
-			},
-			{
-				"index": 93,
-				"attached_to": 78,
-				"class_list": ["usb", "unknown"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0000",
-					"name": "Unclassified device",
-					"value": 0
-				},
-				"sub_class": {
-					"hex": "0000",
-					"name": "Unclassified device",
-					"value": 0
-				},
-				"vendor": {
-					"hex": "041e",
-					"name": "Creative Labs",
-					"value": 1054
-				},
-				"device": {
-					"hex": "329d",
-					"name": "Sound Blaster GS5",
-					"value": 12957
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "25.00",
-					"value": 0
-				},
-				"serial": "MF8470",
-				"model": "Creative Sound Blaster GS5",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.3/usb3/3-2/3-2:1.0",
-				"sysfs_bus_id": "3-2:1.0",
-				"unix_device_names": [
-					"/dev/input/by-id/usb-Creative_Technology_Ltd_Sound_Blaster_GS5_MF8470-event-if00",
-					"/dev/input/by-path/pci-0000:12:00.3-usb-0:2:1.0-event",
-					"/dev/input/by-path/pci-0000:12:00.3-usbv2-0:2:1.0-event",
-					"/dev/input/event3"
-				],
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 12000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 0,
-					"interface_class": {
-						"hex": "0003",
-						"name": "hid",
-						"value": 3
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 0,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "usbhid",
-				"driver_module": "usbhid",
-				"drivers": ["usbhid"],
-				"driver_modules": ["usbhid"],
-				"module_alias": "usb:v041Ep329Dd2500dc00dsc00dp00ic03isc00ip00in00"
-			},
-			{
-				"index": 95,
-				"attached_to": 90,
-				"class_list": ["usb", "unknown"],
-				"bus_type": {
-					"hex": "0086",
-					"name": "USB",
-					"value": 134
-				},
-				"slot": {
-					"bus": 0,
-					"number": 0
-				},
-				"base_class": {
-					"hex": "0000",
-					"name": "Unclassified device",
-					"value": 0
-				},
-				"sub_class": {
-					"hex": "0000",
-					"name": "Unclassified device",
-					"value": 0
-				},
-				"vendor": {
-					"hex": "12d1",
-					"name": "HUAWEI",
-					"value": 4817
-				},
-				"device": {
-					"hex": "10d1",
-					"name": "HUAWEI Mouse CD26 SE",
-					"value": 4305
-				},
-				"revision": {
-					"hex": "0000",
-					"name": "1.11",
-					"value": 0
-				},
-				"model": "HUAWEI Mouse CD26 SE",
-				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb1/1-3/1-3:1.1",
-				"sysfs_bus_id": "1-3:1.1",
-				"resources": [
-					{
-						"type": "baud",
-						"speed": 12000000,
-						"bits": 0,
-						"stop_bits": 0,
-						"parity": 0,
-						"handshake": 0
-					}
-				],
-				"detail": {
-					"device_class": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"device_protocol": 0,
-					"interface_class": {
-						"hex": "0003",
-						"name": "hid",
-						"value": 3
-					},
-					"interface_subclass": {
-						"hex": "0000",
-						"name": "per_interface",
-						"value": 0
-					},
-					"interface_protocol": 0,
-					"interface_number": 1,
-					"interface_alternate_setting": 0
-				},
-				"hotplug": "usb",
-				"driver": "usbhid",
-				"driver_module": "usbhid",
-				"drivers": ["usbhid"],
-				"driver_modules": ["usbhid"],
-				"module_alias": "usb:v12D1p10D1d0111dc00dsc00dp00ic03isc00ip00in01"
-			},
-			{
-				"index": 98,
-				"attached_to": 94,
+				"index": 90,
+				"attached_to": 81,
 				"class_list": ["usb", "unknown"],
 				"bus_type": {
 					"hex": "0086",
@@ -5928,8 +5845,8 @@
 				},
 				"serial": "18004D0011717HHWC",
 				"model": "BY Tech HERO 84 HE",
-				"sysfs_id": "/devices/pci0000:00/0000:00:08.1/0000:12:00.4/usb5/5-1/5-1:1.2",
-				"sysfs_bus_id": "5-1:1.2",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-5/6-5.3/6-5.3:1.2",
+				"sysfs_bus_id": "6-5.3:1.2",
 				"resources": [
 					{
 						"type": "baud",
@@ -5972,6 +5889,90 @@
 				"drivers": ["usbhid"],
 				"driver_modules": ["usbhid"],
 				"module_alias": "usb:v372Ep103Ed0216dc00dsc00dp00ic03isc00ip00in02"
+			},
+			{
+				"index": 92,
+				"attached_to": 71,
+				"class_list": ["usb", "unknown"],
+				"bus_type": {
+					"hex": "0086",
+					"name": "USB",
+					"value": 134
+				},
+				"slot": {
+					"bus": 0,
+					"number": 0
+				},
+				"base_class": {
+					"hex": "0000",
+					"name": "Unclassified device",
+					"value": 0
+				},
+				"sub_class": {
+					"hex": "0000",
+					"name": "Unclassified device",
+					"value": 0
+				},
+				"vendor": {
+					"hex": "0db0",
+					"name": "Generic",
+					"value": 3504
+				},
+				"device": {
+					"hex": "7696",
+					"name": "USB Audio",
+					"value": 30358
+				},
+				"revision": {
+					"hex": "0000",
+					"name": "0.02",
+					"value": 0
+				},
+				"model": "Generic USB Audio",
+				"sysfs_id": "/devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:0c.0/0000:10:00.0/usb6/6-6/6-6:1.7",
+				"sysfs_bus_id": "6-6:1.7",
+				"resources": [
+					{
+						"type": "baud",
+						"speed": 480000000,
+						"bits": 0,
+						"stop_bits": 0,
+						"parity": 0,
+						"handshake": 0
+					}
+				],
+				"detail": {
+					"device_class": {
+						"hex": "00ef",
+						"name": "miscellaneous",
+						"value": 239
+					},
+					"device_subclass": {
+						"hex": "0002",
+						"name": "comm",
+						"value": 2
+					},
+					"device_protocol": 1,
+					"interface_class": {
+						"hex": "0003",
+						"name": "hid",
+						"value": 3
+					},
+					"interface_subclass": {
+						"hex": "0000",
+						"name": "per_interface",
+						"value": 0
+					},
+					"interface_protocol": 0,
+					"interface_number": 7,
+					"interface_alternate_setting": 0
+				},
+				"hotplug": "usb",
+				"driver": "usbhid",
+				"driver_module": "usbhid",
+				"drivers": ["usbhid"],
+				"driver_modules": ["usbhid"],
+				"module_alias": "usb:v0DB0p7696d0002dcEFdsc02dp01ic03isc00ip00in07"
 			}
 		],
 		"usb_controller": [
@@ -6156,10 +6157,10 @@
 					"secondary_bus": 0,
 					"prog_if": 48
 				},
-				"driver": "xhci_hcd",
-				"driver_module": "xhci_pci",
-				"drivers": ["xhci_hcd"],
-				"driver_modules": ["xhci_pci"],
+				"driver": "xhci-pci-prom21",
+				"driver_module": "xhci_pci_prom21",
+				"drivers": ["xhci-pci-prom21"],
+				"driver_modules": ["xhci_pci_prom21"],
 				"module_alias": "pci:v00001022d000043F7sv00001B21sd00001142bc0Csc03i30"
 			},
 			{
