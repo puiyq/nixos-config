@@ -120,6 +120,20 @@
             PROTON_USE_WOW64 = true;
           };
         };
+        "244210" = {
+          enable = true;
+          name = "Assetto Corsa";
+          compatTool = pkgs.proton-ge-bin;
+          wrappers = [ (lib.getExe pkgs.gamemode) ];
+          env = {
+            PROTON_ENABLE_WAYLAND = true;
+            PROTON_USE_WOW64 = true;
+            WINE_DBGHELP_OLD_PDB = true;
+          };
+          dllOverrides = {
+            dwrite = "n,b";
+          };
+        };
       };
       nonSteamApps = {
         "White Album 2" = {
