@@ -1,6 +1,7 @@
 {
   inputs,
   config,
+  hostname,
   username,
   ...
 }:
@@ -25,15 +26,13 @@ in
   imports = [ inputs.omniflake.flakes.sops-nix.nixosModules.sops ];
 
   sops = {
-    defaultSopsFile = ./hosts/popipa.yaml;
+    defaultSopsFile = ./hosts/${hostname}.yaml;
 
     age.keyFile = "/var/lib/sops-nix/keys.txt";
 
     secrets = {
-      "popipa/root_password".neededForUsers = true;
-      "popipa/user_password".neededForUsers = true;
-      "roselia/root_password".neededForUsers = true;
-      "roselia/user_password".neededForUsers = true;
+      "root_password".neededForUsers = true;
+      "user_password".neededForUsers = true;
     }
     // dynamicSecrets;
 
