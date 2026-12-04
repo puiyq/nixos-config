@@ -67,11 +67,7 @@
               hostname = "popipa";
               username = "kasumi";
             };
-            modules = [
-              ./hosts/popipa
-              inputs.chaotic.nixosModules.default
-              inputs.omniflake.flakes.disko.nixosModules.disko
-            ];
+            modules = [ ./hosts/popipa ];
           };
           roselia = inputs.nixpkgs.lib.nixosSystem {
             specialArgs = {
@@ -79,11 +75,7 @@
               hostname = "roselia";
               username = "yukina";
             };
-            modules = [
-              ./hosts/roselia
-              inputs.chaotic.nixosModules.default
-              inputs.omniflake.flakes.disko.nixosModules.disko
-            ];
+            modules = [ ./hosts/roselia ];
           };
         };
       }

@@ -1,9 +1,12 @@
 {
   pkgs,
+  inputs,
   hostname,
   ...
 }:
 {
+  imports = [ inputs.chaotic.nixosModules.default ];
+
   hardware = {
     facter.reportPath = ../../hosts/${hostname}/facter.json;
     enableRedistributableFirmware = true;

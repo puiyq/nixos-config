@@ -1,4 +1,6 @@
-{
+{ inputs, ... }: {
+  imports = [ inputs.omniflake.flakes.disko.nixosModules.disko ];
+
   disko.devices = {
     disk = {
       main = {
