@@ -15,7 +15,6 @@
     helix.enable = false;
     blender.enable = false;
     fcitx5.enable = false;
-    wayprompt.enable = false;
   };
 
   home.pointerCursor.enable = true;
