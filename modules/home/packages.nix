@@ -26,6 +26,7 @@
     lm_sensors
     microfetch
     nautilus
+    nix-tree
     nixfmt-rs
     pciutils # Collection Of Tools For Inspecting PCI Devices
     pilinara
