@@ -2,7 +2,6 @@
   inputs,
   username,
   config,
-  pkgs,
   ...
 }:
 
@@ -21,8 +20,6 @@ in
   imports = [ inputs.omniflake.flakes.selector4nix.nixosModules.selector4nix ];
 
   nix = {
-    package = pkgs.nixVersions.latest;
-
     daemonCPUSchedPolicy = "idle";
     daemonIOSchedClass = "idle";
     channel.enable = false;
@@ -30,7 +27,6 @@ in
       use-xdg-base-directories = true;
       auto-allocate-uids = true;
       auto-optimise-store = true;
-      allow-import-from-derivation = false;
       keep-going = true;
       use-cgroups = true;
       http3 = true;

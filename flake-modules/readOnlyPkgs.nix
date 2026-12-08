@@ -5,6 +5,7 @@
     let
       overlays = [
         inputs.omniflake.flakes.selector4nix.overlays.default
+        inputs.omniflake.flakes.niets.overlays.full
         inputs.chaotic.overlays.cache-friendly
         inputs.wowtype.overlays.default
         inputs.mynur.overlays.default
